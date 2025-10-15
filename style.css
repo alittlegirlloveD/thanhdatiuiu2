@@ -1,0 +1,12 @@
+.container > p {
+  color: green;
+}
+.box + p {
+  color: red;
+}
+.box ~ p {
+  font-style: italic;
+}
+.box p {
+  background-color: yellow;
+}
